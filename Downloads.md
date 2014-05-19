@@ -1,7 +1,7 @@
 ### Download The Latest Official RHadoop Releases
 
 * [__plyrmr-0.2.0__](http://goo.gl/Guj9FI)
-* [__rmr-3.1.1__](http://goo.gl/xcz5Zf)
+* [__rmr-3.1.1__](http://goo.gl/UpK2y9)
 * [__rmr-3.1.0__ for Windows](http://goo.gl/RINTCJ)
 * [__rhdfs-1.0.8__](https://github.com/RevolutionAnalytics/rhdfs/blob/master/build/rhdfs_1.0.8.tar.gz?raw=true)
 * [__rhdfs-1.0.8__ for Windows](https://github.com/RevolutionAnalytics/rhdfs/blob/master/build/rhdfs_1.0.8.zip?raw=true)
