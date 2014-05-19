@@ -4,6 +4,8 @@
 * switched to Imports to prevent namespace pollution
 * silenced some warnings
 
+See [New in this release](https://github.com/RevolutionAnalytics/rmr2/blob/3.1.1/docs/new-in-this-release.md) for details.
+
 ## plyrmr 0.2.0
 
 * redesigned API for simplicity
