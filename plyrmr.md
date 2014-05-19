@@ -15,7 +15,7 @@ This package has a [Github repo](http://github/com/RevolutionAnalytics/plyrmr), 
 
 ## Prerequisites and installation
 
- * [[rmr]] 3.1 or higher.
+ * [[rmr]] 3.1.1 or higher.
  * `plyrmr` installed on each node of a Hadoop cluster together with its dependencies (see the [DESCRIPTION file](https://github.com/RevolutionAnalytics/plyrmr/blob/master/DESCRIPTION), `depends:` line). 
 ```
 
