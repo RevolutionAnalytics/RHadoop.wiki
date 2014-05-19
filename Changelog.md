@@ -6,6 +6,8 @@
 * `count.cols` doesn't drop numeric columns
 * bug fixes and the a test suite
 
+See [New in this release](https://github.com/RevolutionAnalytics/plyrmr/blob/0.3.0/docs/new-in-this-release.md) for details.
+
 ## rmr 3.1.1
 
 * fixed support for date columns and logical NAs
