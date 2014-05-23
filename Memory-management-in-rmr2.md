@@ -78,4 +78,4 @@ backend.parameters =
 Again that `1` will have to be raised to something like 0.95 of available reduce slots in your cluster.
 
 ## The future
-I think for better utilization with mixed loads the [capacity scheduler](https://hadoop.apache.org/docs/stable/capacity_scheduler.html) is very promising. 
+I think for better utilization with mixed loads the [capacity scheduler](https://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/CapacityScheduler.html) is very promising.  
