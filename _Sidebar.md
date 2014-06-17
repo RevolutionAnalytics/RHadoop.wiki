@@ -1,5 +1,5 @@
 ||
-|:-:|
+| -- |
 | [[Downloads]]|
 | [plyrmr](user>plyrmr>Home)|
 | [rhbase](user>rhbase>Home)|
