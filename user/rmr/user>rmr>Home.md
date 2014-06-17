@@ -26,19 +26,3 @@ If you use Globus Provision, check out this https://github.com/nbest937/gp-rhado
 
 MapR provides [specific instructions](http://www.mapr.com/Download-document/26-RHadoop-and-MapR) for their distribution of Hadoop
 
-## Contents
-
-* [[API design]]
-* [[Changelog]]
-* [Comparison of high level languages for mapreduce: k means](https://github.com/RevolutionAnalytics/RHadoop/wiki/Comparison-of-high-level-languages-for-mapreduce-k-means)
-* [[Debugging rmr programs]]
-* [[Design Philosophy]]
-* [[Documentation guidelines for rmr]]
-* [[Efficient rmr techniques]]
-* [[FAQ]]
-* [Getting data in and out](https://github.com/RevolutionAnalytics/rmr2/blob/master/docs/getting-data-in-and-out.md)
-* [Tutorial](https://github.com/RevolutionAnalytics/rmr2/blob/master/docs/tutorial.md)
-* [[Use Cases]]
-* [[Which Hadoop for rmr]]
-* [[Wishlist]]
-* [[Writing composable mapreduce jobs]]
