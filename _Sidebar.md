@@ -1,7 +1,5 @@
-||
-| -- |
-| [[Downloads]]|
-| [plyrmr](user>plyrmr>Home)|
-| [rhbase](user>rhbase>Home)|
-| [rhdfs](user>rhdfs>Home)|
-| [rmr](user>rmr>Home)|
+[[Downloads]]  
+[plyrmr](user>plyrmr>Home)  
+[rhbase](user>rhbase>Home)  
+[rhdfs](user>rhdfs>Home)  
+[rmr](user>rmr>Home)  
