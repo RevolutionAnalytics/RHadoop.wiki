@@ -6,9 +6,9 @@ RHadoop is a collection of four R packages that allow users to manage and analyz
 RHadoop consists of the following packages:
 
 * NEW! [plyrmr](user>plyrmr>Home) - higher level plyr-like data processing for structured data, powered by `rmr`
-* [[rmr]] - functions providing Hadoop MapReduce functionality in R 
-* [[rhdfs]] - functions providing file management of the HDFS from within R 
-* [[rhbase]] - functions providing database management for the HBase distributed database from within R
+* [rmr](user>rmr>Home) - functions providing Hadoop MapReduce functionality in R 
+* [rhdfs](user>rhdfs>Home) - functions providing file management of the HDFS from within R 
+* [rhbase](user>rhbase>Home) - functions providing database management for the HBase distributed database from within R
 
 
 # More information about RHadoop
