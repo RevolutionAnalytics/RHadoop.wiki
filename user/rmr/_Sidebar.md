@@ -1,4 +1,4 @@
-[Changelog](user>rmr>Changelog)  
+**[Changelog](user>rmr>Changelog)  
 [Comparison of high level languages for mapreduce k means](user>rmr>Comparison-of-high-level-languages-for-mapreduce-k-means)  
 [Debugging rmr programs](user>rmr>Debugging-rmr-programs)  
 [Efficient rmr techniques](user>rmr>Efficient-rmr-techniques)  
@@ -12,4 +12,4 @@
 [Use Cases](user>rmr>Use-Cases)  
 [Writing Composable Mapreduce Jobs](user>rmr>Writing-composable-mapreduce-jobs)  
 [rmr2 Settings](user>rmr>rmr2-settings)  
-[Up](user>Home)  
+[Up](user>Home)**  
