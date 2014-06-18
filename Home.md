@@ -1,7 +1,8 @@
 &nbsp;
 #About
-RHadoop is a collection of four R packages that allow users to manage and analyze data with Hadoop. The packages have been implemented and tested in Cloudera's distribution of Hadoop <a href="http://www.cloudera.com/hadoop/">(CDH3) & (CDH4)</a>  and R 2.15.0.  The packages have also been tested with <a href="http://www.revolutionanalytics.com/downloads/">Revolution R 4.3, 5.0, and 6.0</a>. For rmr see [Compatibility](https://github.com/RevolutionAnalytics/rmr2/blob/master/docs/compatibility.md).
+RHadoop is a collection of four R packages that allow users to manage and analyze data with Hadoop. The packages are regularly tested (and always before a release) on recent releases of the Cloudera and Hortonworks Hadoop distributions and should have broad compatibility with open source Hadoop and mapR's distribution. We normally test on recent Revolution R and CentOS releases, but we expect all the RHadoop packages to work on a recent release of open source R and Linux.
 
+For more detailed information concerning rmr see [Compatibility] https://github.com/RevolutionAnalytics/rmr2/blob/master/docs/compatibility.md).
 
 RHadoop consists of the following packages:
 
