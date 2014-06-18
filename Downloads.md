@@ -29,7 +29,7 @@ Either way, you can now continue with normal installation instructions
 
 See the package specific pages:
 
-* [[rhdfs]]
-* [[rhbase]]
-* [[rmr]]
-* [[plyrmr]]
+* [rhdfs](user>rhdfs>Home)
+* [rhbase](user>rhbase>Home)
+* [rmr](user>rmr>Home)
+* [plyrmr](user>plyrmr>Home)
