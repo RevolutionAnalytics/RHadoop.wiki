@@ -1,5 +1,5 @@
 [Contribute to the RHadoop project](dev>Contribute-to-the-RHadoop-project)  
-[Release Process](dev>Release-Process.md)  
-[Version Control Guidelines](dev>Version-Control-Guidelines.md)  
+[Release Process](dev>Release-Process)  
+[Version Control Guidelines](dev>Version-Control-Guidelines)  
 [rmr](dev>rmr>Home)  
 [Up](Home)  
