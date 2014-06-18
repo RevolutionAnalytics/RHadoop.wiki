@@ -35,7 +35,7 @@ Questions: Please participate in our [discussion group](https://groups.google.co
 * 10/14/2013 rhdfs 1.0.7 released. Update for HDP 1.3 Windows
 * 10/9/2013 [plyrmr](user>plyrmr>Home) 0.1.0 is available. 
 * 10/7/2013 [rmr](user>rmr>Home) 2.3.0 is available. See the [Changelog](user>rmr>Changelog).
-* 9/27/2013 Preview for [plyrmr](user>plyrmr>Home) is available.
+* 9/27/2013 A preview for [plyrmr](user>plyrmr>Home) is available.
 * 6/18/2013 rmr 2.2.2 released, two bug fixes, one very important, upgrade recommended. See the [Changelog](user>rmr>Changelog).
 * 6/21/2013 rhbase 1.2.0 released, adds `character` serialization, fixes `raw`. 
 * 6/21/2013 rhdfs 1.0.6 released, adds windows compatibility.
