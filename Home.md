@@ -33,9 +33,9 @@ Questions: Please participate in our [discussion group](https://groups.google.co
 * 2/10/2014 rmr 3.0.0 released. Faster, do I need to say more? See the [Changelog](user>rmr>Changelog)
 * 11/11/2013 rhdfs 1.0.8 released. Compatibility with Hadoop 3.0.0.
 * 10/14/2013 rhdfs 1.0.7 released. Update for HDP 1.3 Windows
-* 10/9/2013 [[plyrmr]] 0.1.0 is available. See [[plyrmr]].
-* 10/7/2013 [[rmr]] 2.3.0 is available. See the [Changelog](user>rmr>Changelog).
-* 9/27/2013 Preview for [[plyrmr]] is available.
+* 10/9/2013 [plyrmr](user>plyrmr>Home) 0.1.0 is available. See [[plyrmr]].
+* 10/7/2013 [rmr](user>rmr>Home) 2.3.0 is available. See the [Changelog](user>rmr>Changelog).
+* 9/27/2013 Preview for [plyrmr](user>plyrmr>Home) is available.
 * 6/18/2013 rmr 2.2.2 released, two bug fixes, one very important, upgrade recommended. See the [Changelog](user>rmr>Changelog).
 * 6/21/2013 rhbase 1.2.0 released, adds `character` serialization, fixes `raw`. 
 * 6/21/2013 rhdfs 1.0.6 released, adds windows compatibility.
