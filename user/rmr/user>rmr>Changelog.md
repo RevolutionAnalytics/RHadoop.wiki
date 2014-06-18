@@ -1,13 +1,3 @@
-## plyrmr 0.3.0
-
-* partial `ungroup` to "coarsen" grouping.
-* extension packs bring back some beloved 0.1.0 oldies
-* `quantile.cols` now has an exact mode when approximation is not necessary.
-* `count.cols` doesn't drop numeric columns
-* bug fixes and the a test suite
-
-See [New in this release](https://github.com/RevolutionAnalytics/plyrmr/blob/0.3.0/docs/new-in-this-release.md) for details.
-
 ## rmr 3.1.1
 
 * fixed support for date columns and logical NAs
@@ -15,15 +5,6 @@ See [New in this release](https://github.com/RevolutionAnalytics/plyrmr/blob/0.3
 * silenced some warnings
 
 See [New in this release](https://github.com/RevolutionAnalytics/rmr2/blob/3.1.1/docs/new-in-this-release.md) for details.
-
-## plyrmr 0.2.0
-
-* redesigned API for simplicity
-* special argument `.data` for global data frame operation as opposed to column-level ones
-* too many to squeeze in a changelog
-
-See [New in this release](https://github.com/RevolutionAnalytics/plyrmr/blob/0.2.0/docs/new-in-this-release.md) for details.
-
 
 ## rmr 3.1.0
 
@@ -62,15 +43,6 @@ See [New in this release](https://github.com/RevolutionAnalytics/rmr2/blob/2.3.0
 * Fixes two bugs, one of which can cause occasional, hard to detect data corruption. Recommended upgrade.
 
 See [New in this release](https://github.com/RevolutionAnalytics/rmr2/blob/2.2.2/docs/new-in-this-release.md) for details.
-
-
-## rhbase 1.2.0
-
-* Adds "character" serialization which inherits the behavior of what was "raw" in the previous release. "raw" is now really raw, meaning database contents are represented as raw vectors, no transformations applied.
-
-## rhdfs 1.0.6
-
-* Compatible with Hortonworks Data Platform for windows.
 
 ## rmr 2.2.1
 
