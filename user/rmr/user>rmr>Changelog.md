@@ -29,7 +29,7 @@ See [New in this release](https://github.com/RevolutionAnalytics/rmr2/blob/3.0.0
 
 ## rmr 2.3.0
 
-* Supports the upcoming [[plyrmr]] package, now in preview.
+* Supports the upcoming [plyrmr](user>plyrmr>Home) package, now in preview.
 * New backend independent file operations 
 * New "pig.hive" format to import/export from/to those systems
 * Speed improvements when using data frames.
