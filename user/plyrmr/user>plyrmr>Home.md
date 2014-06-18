@@ -1,7 +1,7 @@
 &nbsp;
 ## Overview
 
-This R package enables the R user to perform common data manipulation operations, as found in popular packages such as `plyr` and `reshape2`, on very large data sets stored on Hadoop. Like [[rmr]], it relies on Hadoop mapreduce to perform its tasks, but it provides a familiar plyr-like interface while hiding many of the mapreduce details. `plyrmr` provides:
+This R package enables the R user to perform common data manipulation operations, as found in popular packages such as `plyr` and `reshape2`, on very large data sets stored on Hadoop. Like [rmr](user>rmr>Home), it relies on Hadoop mapreduce to perform its tasks, but it provides a familiar plyr-like interface while hiding many of the mapreduce details. `plyrmr` provides:
 
 * Hadoop-capable equivalents of well known data.frame functions: `transmute` and `bind.cols` generalize over `transform` and `summarize`;  `select` from `dplyr`; `melt` and `dcast` from `reshape2`; sampling, quantiles, counting and more.
 * Simple but powerful ways of applying many functions operating on data frames to Hadoop data sets: `gapply` and `magic.wand`.
