@@ -1,7 +1,7 @@
 ###Contact Us
 We are interested in help with any of the following:
 
-* Documentation (see also [[Documentation Guidelines for rmr]])
+* Documentation (see also [Documentation Guidelines for rmr](dev>rmr>Documentation-Guidelines-for-rmr) )
 * Examples and tutorials
 * Development
 
