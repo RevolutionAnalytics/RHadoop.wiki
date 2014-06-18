@@ -12,3 +12,4 @@
 [Use Cases](user>rmr>Use-Cases)  
 [Writing Composable Mapreduce Jobs](user>rmr>Writing-composable-mapreduce-jobs)  
 [rmr2 Settings](user>rmr>rmr2-settings)  
+[Up](user>Home)
