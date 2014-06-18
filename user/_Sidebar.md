@@ -2,5 +2,5 @@
 ##### [rhbase](user>rhbase>Home)  
 ##### [rhdfs](user>rhdfs>Home)  
 ##### [rmr](user>rmr>Home)  
-##### [Home](user>Home)  
+##### [user](user>Home)  
 ##### [Up](Home)  

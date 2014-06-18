@@ -4,7 +4,6 @@
 ##### [Efficient rmr techniques](user>rmr>Efficient-rmr-techniques)  
 ##### [Finding Frequent Itemsets](user>rmr>Finding-Frequent-Itemsets)   
 ##### [Getting data in and out](user>rmr>Getting-data-in-and-out)  
-##### [Home](user>rmr>Home)  
 ##### [Keyval types and combinations](user>rmr>Keyval-types-and-combinations)  
 ##### [Learning Resources](user>rmr>Learning-resources)  
 ##### [Memory management in rmr2](user>rmr>Memory-management-in-rmr2)  
@@ -12,4 +11,5 @@
 ##### [Use Cases](user>rmr>Use-Cases)  
 ##### [Writing Composable Mapreduce Jobs](user>rmr>Writing-composable-mapreduce-jobs)  
 ##### [rmr2 Settings](user>rmr>rmr2-settings)  
+##### [rmr](user>rmr>Home)  
 ##### [Up](user>Home)  
