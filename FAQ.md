@@ -12,7 +12,7 @@ If they are temporary, hadoop may retry a specific task a number of times. If th
 
 ### What is debugging like on hadoop?
 
-See [[Debugging rmr programs]]
+See [Debugging rmr programs](user>rmr>Debugging rmr programs)
  
 ### Is there some minimal set of things that an R programmer needs to know about hadoop?
 
