@@ -146,8 +146,6 @@ See [New in this release](http://github.com/RevolutionAnalytics/RHadoop/blob/4ef
 * Better data frame conversions
 * Adopted a uniform.naming.convention
 * New package options API
-
-See [[rmr v1.2 overview]] for details
  
 ## rmr 1.1 
 
