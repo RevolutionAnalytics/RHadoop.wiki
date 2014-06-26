@@ -1,4 +1,4 @@
-This should look like a checklist, but it really doesn't work one. If you release a package, make a copy and use as a guide. It looks right in a gist, for instance. Always work in progress, please provide feedback.
+This should look like a checklist, but it really doesn't work one. If you release a package, make a copy and use as a guide. It works in a gist, for instance. Always work in progress, please provide feedback.
 
 - [ ] update version #
 - [ ] what's new
