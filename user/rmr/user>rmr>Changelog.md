@@ -1,3 +1,7 @@
+## rmr 3.1.2
+
+* Adds windows compatibility
+
 ## rmr 3.1.1
 
 * fixed support for date columns and logical NAs
