@@ -1,3 +1,6 @@
+## rhbase 1.2.1
+
+* Compatibility with CDH5
 
 ## rhbase 1.2.0
 
