@@ -2,8 +2,8 @@ First a table to categorize keyval pairs. Keys and values fall in three categori
 
 <table>
 <tr><td>key/val</td><td>	NULL</td><td>	0-length such as integer(0)	</td><td>length > 0</td>
-</tr><tr><td>NULL</td><td>	0-length keyval</td><td>	0-length keyval</td><td>	NULL keys</td>
-</tr><tr><td>0-length such as integer(0)</td><td>	NO	</td><td>0-length keyval</td><td>NO</td>
+</tr><tr><td>NULL</td><td>	keyval(NULL, NULL)</td><td>	keyval(NULL, NULL)</td><td>	NULL keys</td>
+</tr><tr><td>0-length such as integer(0)</td><td>	keyval(NULL, NULL)	</td><td>keyval(NULL, NULL)</td><td>NO</td>
 </tr><tr><td>length > 0</td><td>	NO</td><td>	NO</td><td>	normal case</td>
 </tr></table>
 
