@@ -1,3 +1,8 @@
+
+## rmr 3.2.0
+* mapreduce returns job and application id as attributes
+* multiple bug fixes related to `keyval` corner cases (check also [[user>rmr>Keyval-types-and-combinations]]), factor serialization, profiling, outer joins, hbase format build, and package load order.
+
 ## rmr 3.1.2
 
 * Adds windows compatibility
