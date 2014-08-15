@@ -23,6 +23,8 @@ RHadoop consists of the following packages:
 Questions: Please participate in our [discussion group](https://groups.google.com/forum/?fromgroups#!forum/rhadoop). 
 
 # News
+* 8/15/2014  [rmr](user>plyrmr>Home) 0.4.0 brings fast aggregations and swappable backends. 
+* 8/15/2014  [rmr](user>rmr>Home) 3.2.0 released, mostly bug fixes
 * 7/9/2014 [rhbase](user>rhbase>Home) 1.2.1 released with CDH5 compatibility
 * 6/28/2014 [rmr](user>rmr>Home) 3.1.2 released, adds windows compatibility.
 * 5/19/2014 [plyrmr](user>plyrmr>Home) 0.3.0 released with partial `ungroup`, extension packs and improved `quantile.cols` and `count.cols`, plus a raft of bug fixes. See the [Changelog](user>plyrmr>Changelog).

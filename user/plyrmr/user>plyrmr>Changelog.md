@@ -1,7 +1,7 @@
 ## plyrmr 0.4.0
 
 * fast aggregation based on `dplyr` functions.
-* system of swappable backend like `rmr2`.
+* system of swappable backends like `rmr2`.
 * package options like `rmr2`.
 * depends on `rmr2` 3.2.0 to pick up some bug fixes
 
