@@ -1,12 +1,13 @@
 &nbsp;
 #About
-RHadoop is a collection of four R packages that allow users to manage and analyze data with Hadoop. The packages are regularly tested (and always before a release) on recent releases of the Cloudera and Hortonworks Hadoop distributions and should have broad compatibility with open source Hadoop and mapR's distribution. We normally test on recent Revolution R and CentOS releases, but we expect all the RHadoop packages to work on a recent release of open source R and Linux.
+RHadoop is a collection of five R packages that allow users to manage and analyze data with Hadoop. The packages are regularly tested (and always before a release) on recent releases of the Cloudera and Hortonworks Hadoop distributions and should have broad compatibility with open source Hadoop and mapR's distribution. We normally test on recent Revolution R and CentOS releases, but we expect all the RHadoop packages to work on a recent release of open source R and Linux.
 
 For more detailed information concerning [rmr](user>rmr>Home) see [Compatibility]( https://github.com/RevolutionAnalytics/rmr2/blob/master/docs/compatibility.md).
 
 RHadoop consists of the following packages:
 
-* NEW! [plyrmr](user>plyrmr>Home) - higher level plyr-like data processing for structured data, powered by `rmr`
+* NEW![ravro](user>ravro>Home) - read and write files in avro format
+* [plyrmr](user>plyrmr>Home) - higher level plyr-like data processing for structured data, powered by `rmr`
 * [rmr](user>rmr>Home) - functions providing Hadoop MapReduce functionality in R 
 * [rhdfs](user>rhdfs>Home) - functions providing file management of the HDFS from within R 
 * [rhbase](user>rhbase>Home) - functions providing database management for the HBase distributed database from within R
@@ -23,6 +24,7 @@ RHadoop consists of the following packages:
 Questions: Please participate in our [discussion group](https://groups.google.com/forum/?fromgroups#!forum/rhadoop). 
 
 # News
+* 8/27/2014  [ravro](user>ravro>Home) 1.0.4
 * 8/15/2014  [rmr](user>plyrmr>Home) 0.4.0 brings fast aggregations and swappable backends. 
 * 8/15/2014  [rmr](user>rmr>Home) 3.2.0 released, mostly bug fixes
 * 7/9/2014 [rhbase](user>rhbase>Home) 1.2.1 released with CDH5 compatibility

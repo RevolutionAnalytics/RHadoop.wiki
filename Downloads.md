@@ -1,5 +1,6 @@
 ### Download The Latest Official RHadoop Releases
 
+* [__ravro-1.0.3__](https://github.com/RevolutionAnalytics/ravro/blob/1.0.4/build/ravro_1.0.4.tar.gz?raw=true)
 * [__plyrmr-0.4.0__](http://goo.gl/0M2kj7)
 * [__rmr-3.2.0__](http://goo.gl/51IvMs)
 * [__rmr-3.2.0__ for Windows](http://goo.gl/JtTlfH)
@@ -29,6 +30,7 @@ Either way, you can now continue with normal installation instructions
 
 See the package specific pages:
 
+* [ravro](user>ravro>Home)
 * [rhdfs](user>rhdfs>Home)
 * [rhbase](user>rhbase>Home)
 * [rmr](user>rmr>Home)
