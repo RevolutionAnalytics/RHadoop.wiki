@@ -6,7 +6,7 @@ For more detailed information concerning [rmr](user>rmr>Home) see [Compatibility
 
 RHadoop consists of the following packages:
 
-* NEW![ravro](user>ravro>Home) - read and write files in avro format
+* NEW! [ravro](user>ravro>Home) - read and write files in avro format
 * [plyrmr](user>plyrmr>Home) - higher level plyr-like data processing for structured data, powered by `rmr`
 * [rmr](user>rmr>Home) - functions providing Hadoop MapReduce functionality in R 
 * [rhdfs](user>rhdfs>Home) - functions providing file management of the HDFS from within R 
