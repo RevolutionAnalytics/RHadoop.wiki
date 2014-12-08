@@ -1,3 +1,9 @@
+## rmr 3.3.0
+
+*`dfs.ls` and the Avro input format
+* small enhancements and bug fixes
+
+See [New in this release](https://github.com/RevolutionAnalytics/rmr2/blob/3.3.0/docs/new-in-this-release.md) for details.
 
 ## rmr 3.2.0
 * mapreduce returns job and application id as attributes

@@ -22,18 +22,18 @@ RHadoop consists of the following packages:
 Questions: Please participate in our [discussion group](https://groups.google.com/forum/?fromgroups#!forum/rhadoop). 
 
 # News
-* 12/8/2014 [plyrmr](user>plyrmr>Home) 0.5.0. New function `Var` helps using plyrmr in programs. More basic data frame functions in their big data version. Transparent caching of intermediate results. Fast aggregation functions for the small groups case.
-* 12/8/2014 [rmr](user>rmr>Home) 3.3.0 `dfs.ls` and Avro input format, different default Hadoop settings and bug fixes
+* 12/8/2014 [plyrmr](user>plyrmr>Home) 0.5.0. New function `VAR` helps using plyrmr in programs. More basic data frame functions in their big data version. Transparent caching of intermediate results. Fast aggregation functions for the small groups case. See the [Changelog](user>plyrmr>Changelog).
+* 12/8/2014 [rmr](user>rmr>Home) 3.3.0 `dfs.ls` and Avro input format, different default Hadoop settings and bug fixes. See the [Changelog](user>rmr>Changelog).
 * 8/27/2014  [ravro](user>ravro>Home) 1.0.4 give read/write access to Avro files
-* 8/15/2014  [plyrmr](user>plyrmr>Home) 0.4.0 brings fast aggregations and swappable backends. 
-* 8/15/2014  [rmr](user>rmr>Home) 3.2.0 released, mostly bug fixes
+* 8/15/2014  [plyrmr](user>plyrmr>Home) 0.4.0 brings fast aggregations and swappable backends. See the [Changelog](user>plyrmr>Changelog).
+* 8/15/2014  [rmr](user>rmr>Home) 3.2.0 released, mostly bug fixes. See the [Changelog](user>rmr>Changelog).
 * 7/9/2014 [rhbase](user>rhbase>Home) 1.2.1 released with CDH5 compatibility
-* 6/28/2014 [rmr](user>rmr>Home) 3.1.2 released, adds windows compatibility.
+* 6/28/2014 [rmr](user>rmr>Home) 3.1.2 released, adds windows compatibility. See the [Changelog](user>rmr>Changelog).
 * 5/19/2014 [plyrmr](user>plyrmr>Home) 0.3.0 released with partial `ungroup`, extension packs and improved `quantile.cols` and `count.cols`, plus a raft of bug fixes. See the [Changelog](user>plyrmr>Changelog).
 * 5/19/2014 [rmr](user>rmr>Home) 3.1.1 released, a bugfix release. See the [Changelog](user>rmr>Changelog).
 * 3/31/2014 [plyrmr](user>plyrmr>Home) 0.2.0 released with a simplified API and lots of new features. See the [Changelog](user>plyrmr>Changelog).
-* 3/27/2014 [rmr](user>rmr>Home) 3.1.0 released. More flexible tmp dir selection, hbase input filters and many bugs squashed. See the [Changelog](user>rmr>Changelog)
-* 2/10/2014 [rmr](user>rmr>Home) 3.0.0 released. Faster, do I need to say more? See the [Changelog](user>rmr>Changelog)
+* 3/27/2014 [rmr](user>rmr>Home) 3.1.0 released. More flexible tmp dir selection, hbase input filters and many bugs squashed. See the [Changelog](user>rmr>Changelog).
+* 2/10/2014 [rmr](user>rmr>Home) 3.0.0 released. Faster, do I need to say more? See the [Changelog](user>rmr>Changelog).
 * 11/11/2013 [rhdfs](user>rhdfs>Home) 1.0.8 released. Compatibility with Hadoop 3.0.0.
 * 10/14/2013 [rhdfs](user>rhdfs>Home) 1.0.7 released. Update for HDP 1.3 Windows
 * 10/9/2013 [plyrmr](user>plyrmr>Home) 0.1.0 is available. 
@@ -50,7 +50,7 @@ Questions: Please participate in our [discussion group](https://groups.google.co
 * 12/4/2012 [rmr](user>rmr>Home) 2.0.2 released with ligther dependencies and multiple bug fixes. See the [Changelog](user>rmr>Changelog).
 * 10/29/2012 [rmr](user>rmr>Home) 2.0.1 released with multiple bug fixes and tested against most major Hadoop distros. See the [Changelog](user>rmr>Changelog).
 * 10/18/2012 [rhbase](user>rhbase>Home) (1.1) added 'filterstring' support for scan operations on HBase tables (HBase 0.92 or >)
-* 10/1/2012 [rmr](user>rmr>Home) 2.0 released, simplest and fastest [rmr](user>rmr>Home) yet, makes everything vectorized and gives first class status to structured data. See the [Changelog](user>rmr>Changelog)
+* 10/1/2012 [rmr](user>rmr>Home) 2.0 released, simplest and fastest [rmr](user>rmr>Home) yet, makes everything vectorized and gives first class status to structured data. See the [Changelog](user>rmr>Changelog).
 * 9/10/2012 branched rmr-2.0 to prepare for the next release. Also provided a tgz file for download. Many changes and documentation still mostly out of date. Try it if you are able to read the source code. Feedback is welcome.
 * 7/30/2012 [rmr](user>rmr>Home) 1.3.1 tested on major Hadoop distros and Rmd docs &mdash; See the [Changelog](user>rmr>Changelog). 
 * 7/17/2012 [rhdfs](user>rhdfs>Home) (1.0.4) change to handle different classpaths in the init function
@@ -63,5 +63,5 @@ Questions: Please participate in our [discussion group](https://groups.google.co
 * 2/11/2012 New version of [rhbase](user>rhbase>Home) (1.0.2) that installs with thrift 0.8 or greater.
 * 2/1/2012 Binary format  now default in dev, passes all normal checks. Please test. 
 * 24/1/2012 - Merged branch binary-io into dev.Please note some non-backward compatible changes in the API intended to strike a compromise between flexibility and ease of use in the IO department.
-* 12/7/2011 - Version 1.1 of the package [rmr](user>rmr>Home) is available. See the [Changelog](user>rmr>Changelog) for details.
+* 12/7/2011 - Version 1.1 of the package [rmr](user>rmr>Home) is available. See the [Changelog](user>rmr>Changelog). for details.
 * 9/29/2011 - Version 1.0.1 available - fixes some minor defects with R CMD check tests on the packages 
