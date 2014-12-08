@@ -1,4 +1,6 @@
-Users that have deployed rmr2 in production have raised the issue of controlling the amount of memory used by by R while running as a mapper or reducer on the nodes of a cluster. After reviewing some exchanges among Rhipe users and devs and on a Cloudera user forum, we can suggest the approach described below. 
+## THIS IS NOW OBSOLETE, SEE `help(hadoop.settings)`. 
+
+Users that have deployed `rmr2` in production have raised the issue of controlling the amount of memory used by by R while running as a mapper or reducer on the nodes of a cluster. After reviewing some exchanges among Rhipe users and devs and on a Cloudera user forum, we can suggest the approach described below. 
 
 ## The problem
 

@@ -22,8 +22,10 @@ RHadoop consists of the following packages:
 Questions: Please participate in our [discussion group](https://groups.google.com/forum/?fromgroups#!forum/rhadoop). 
 
 # News
-* 8/27/2014  [ravro](user>ravro>Home) 1.0.4
-* 8/15/2014  [rmr](user>plyrmr>Home) 0.4.0 brings fast aggregations and swappable backends. 
+* 12/8/2014 [plyrmr](user>plyrmr>Home) 0.5.0. New function `Var` helps using plyrmr in programs. More basic data frame functions in their big data version. Transparent caching of intermediate results. Fast aggregation functions for the small groups case.
+* 12/8/2014 [rmr](user>rmr>Home) 3.3.0 `dfs.ls` and Avro input format, different default Hadoop settings and bug fixes
+* 8/27/2014  [ravro](user>ravro>Home) 1.0.4 give read/write access to Avro files
+* 8/15/2014  [plyrmr](user>plyrmr>Home) 0.4.0 brings fast aggregations and swappable backends. 
 * 8/15/2014  [rmr](user>rmr>Home) 3.2.0 released, mostly bug fixes
 * 7/9/2014 [rhbase](user>rhbase>Home) 1.2.1 released with CDH5 compatibility
 * 6/28/2014 [rmr](user>rmr>Home) 3.1.2 released, adds windows compatibility.
