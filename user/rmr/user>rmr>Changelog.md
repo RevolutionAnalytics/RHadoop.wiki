@@ -1,3 +1,10 @@
+
+## Final update
+
+From now on the "Changelog" and "New in this release" documents are merged into the [release page](https://github.com/RevolutionAnalytics/rmr2/releases). Please update your links and bookmarks.
+
+
+
 ## rmr 3.3.0
 
 *`dfs.ls` and the Avro input format

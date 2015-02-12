@@ -17,10 +17,9 @@ This package has a [Github repo](http://github.com/RevolutionAnalytics/plyrmr), 
 ## Prerequisites and installation
 
  * [rmr](user>rmr>Home) 3.2.0 or higher.
- * `plyrmr` installed on each node of a Hadoop cluster together with its dependencies (see the [DESCRIPTION file](https://github.com/RevolutionAnalytics/plyrmr/blob/master/pkg/DESCRIPTION), `depends:` and `imports:` lines). The packages `memoise` and `lazyeval` require special instructions. First load the package `devtools`. For memoise, issue this command at the R prompt: `install_github("RevolutionAnalytics/memoise")`. The reason is that its maintainer, the excellent @hadley, would not accept our pull-request for no particular reason, nor he plans to submit to CRAN in the foreseeable future. Hence we were forced into a, hopefully temporary, fork. For `lazyeval`, the command is `install_github("hadley/lazyeval")`. `lazyeval` is new and has not found its way to CRAN just yet.
+ * `plyrmr` installed on each node of a Hadoop cluster together with its dependencies (see the [DESCRIPTION file](https://github.com/RevolutionAnalytics/plyrmr/blob/master/pkg/DESCRIPTION), `depends:` and `imports:` lines). The package `memoise` requires special instructions. First load the package `devtools`. For memoise, issue this command at the R prompt: `install_github("RevolutionAnalytics/memoise")`. The reason is that its maintainer, the excellent @hadley, would not accept our pull-request for no particular reason, nor he plans to submit to CRAN in the foreseeable future. Hence we were forced into a, hopefully temporary, fork.
 
-
-To download `plyrmr` see [[Downloads]].
+To download `plyrmr` see [Releases](https://github.com/RevolutionAnalytics/plyrmr/releases/).
  
  
 ## Contents

@@ -1,3 +1,8 @@
+
+## Final update
+
+From now on the "Changelog" and "New in this release" documents are merged into the [release page](https://github.com/RevolutionAnalytics/plyrmr/releases). Please update your links and bookmarks.
+
 ## plyrmr 0.5.0
 
 * `VAR` function helps using plyrmr for programming.
