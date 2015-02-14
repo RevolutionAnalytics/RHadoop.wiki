@@ -3,7 +3,7 @@
 * [__ravro-1.0.3__](https://github.com/RevolutionAnalytics/ravro/blob/1.0.4/build/ravro_1.0.4.tar.gz?raw=true)
 * [__plyrmr-0.6.0__](https://github.com/RevolutionAnalytics/plyrmr/releases/download/0.6.0/plyrmr_0.6.0.tar.gz)
 * [__rmr-3.3.1__](https://github.com/RevolutionAnalytics/rmr2/releases/download/3.3.1/rmr2_3.3.1.tar.gz)
-* [__rmr-3.3.0__ for Windows](http://goo.gl/eBvmos)
+* [__rmr-3.3.1__ for Windows](https://github.com/RevolutionAnalytics/rmr2/releases/download/3.3.1/rmr2_3.3.1.zip)
 * [__rhdfs-1.0.8__](https://github.com/RevolutionAnalytics/rhdfs/blob/master/build/rhdfs_1.0.8.tar.gz?raw=true)
 * [__rhdfs-1.0.8__ for Windows](https://github.com/RevolutionAnalytics/rhdfs/blob/master/build/rhdfs_1.0.8.zip?raw=true)
 * [__rhbase-1.2.1__](https://github.com/RevolutionAnalytics/rhbase/blob/master/build/rhbase_1.2.1.tar.gz?raw=true)
