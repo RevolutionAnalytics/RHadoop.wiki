@@ -28,6 +28,7 @@ RHadoop consists of the following packages:
 + Post on the [RHadoop Forum] (https://groups.google.com/forum/#!forum/rhadoop)
 
 &nbsp;
+
 **News/Notes**
 * 02/12/2015 [plyrmr](user>plyrmr>Home) 0.6.0 Spark backend now fully functional, some programming-friendly changes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/plyrmr/releases/).
 * 02/12/2015 [rmr](user>rmr>Home) 3.3.1 Bug fixes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/rmr2/releases/).
