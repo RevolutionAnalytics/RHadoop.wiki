@@ -3,20 +3,31 @@ RHadoop is a collection of five R packages that allow users to manage and analyz
 
 RHadoop consists of the following packages:
 
-* [ravro](user>ravro>Home) - read and write files in avro format
-* [plyrmr](user>plyrmr>Home) - higher level plyr-like data processing for structured data, powered by `rmr`
-* [rmr](user>rmr>Home) - functions providing Hadoop MapReduce functionality in R 
-* [rhdfs](user>rhdfs>Home) - functions providing file management of the HDFS from within R 
-* [rhbase](user>rhbase>Home) - functions providing database management for the HBase distributed database from within R
+|Package&nbsp;Name|Description|
+|--------|---------------------|
+|[rhdfs](user>rhdfs>Home)|This package provides basic connectivity to the Hadoop Distributed File System. R programmers can browse, read, write, and modify files stored in HDFS from within R. [Install](Installing-RHadoop-on-RHEL) this package only on the node that will run the R client.|
+|[rhbase](user>rhbase>Home)|This package provides basic connectivity to the HBASE distributed database, using the Thrift server. R programmers can browse, read, write, and modify tables stored in HBASE from within R. [Install](Installing-RHadoop-on-RHEL) this package only on the node that will run the R client.|
+|[plyrmr](user>plyrmr>Home)|This package enables the R user to perform common data manipulation operations, as found in popular packages such as `plyr` and `reshape2`, on very large data sets stored on Hadoop. Like `rmr`, it relies on Hadoop MapReduce to perform its tasks, but it provides a familiar `plyr`-like interface while hiding many of the MapReduce details. [Install](Installing-RHadoop-on-RHEL) this package only **every node** in the cluster.|
+|[rmr2](user>rmr2>Home)|A package that allows R developer to perform statistical analysis in R via Hadoop MapReduce functionality on a Hadoop cluster. [Install](Installing-RHadoop-on-RHEL) this package on **every node** in the cluster.|
+|[ravro](user>ravro>Home)|A package that adds the ability to read and write `avro` files from local and HDFS file system and adds an `avro` input format for `rmr2`. [Install](Installing-RHadoop-on-RHEL) this package only on the node that will run the R client.|
 
+&nbsp;
+
+&nbsp;
 **More Information**
 
-* Problem, suggestion, interesting example? Post on the [RHadoop Forum](https://groups.google.com/forum/#!forum/rhadoop)
 * [Overview of RHadoop](http://blog.revolutionanalytics.com/2011/09/mapreduce-hadoop-r.html) from the Revolution Analytics blog
 * [Slides and Replay](http://www.revolutionanalytics.com/news-events/free-webinars/2011/r-and-hadoop/) of 30-minute presentation about RHadoop, "Leveraging R in Hadoop Environments"
 * [R in a Nutshell, 2nd edition](http://shop.oreilly.com/product/0636920022008.do) devotes a good part of the last chapter to RHadoop. _"The most mature (and best integrated) project for R and Hadoop is RHadoop."_
 * [For developers](dev>Home)
 
+&nbsp;
+
+**Problems, Suggestions, Interesting Examples**
+
++ Post on the [RHadoop Forum] (https://groups.google.com/forum/#!forum/rhadoop)
+
+&nbsp;
 **News/Notes**
 * 02/12/2015 [plyrmr](user>plyrmr>Home) 0.6.0 Spark backend now fully functional, some programming-friendly changes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/plyrmr/releases/).
 * 02/12/2015 [rmr](user>rmr>Home) 3.3.1 Bug fixes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/rmr2/releases/).
