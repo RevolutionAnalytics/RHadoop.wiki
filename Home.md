@@ -1,27 +1,22 @@
-&nbsp;
-#About
-RHadoop is a collection of five R packages that allow users to manage and analyze data with Hadoop. The packages are regularly tested (and always before a release) on recent releases of the Cloudera and Hortonworks Hadoop distributions and should have broad compatibility with open source Hadoop and mapR's distribution. We normally test on recent Revolution R and CentOS releases, but we expect all the RHadoop packages to work on a recent release of open source R and Linux.
+RHadoop is a collection of five R packages that allow users to manage and analyze data with Hadoop. The packages have been tested (and always before a release) on recent releases of the Cloudera and Hortonworks Hadoop distributions and should have broad compatibility with open source Hadoop and mapR's distribution. We normally test on recent Revolution R/Microsoft R and CentOS releases, but we expect all the RHadoop packages to work on a recent release of open source R and Linux.
 
 RHadoop consists of the following packages:
 
-* NEW! [ravro](user>ravro>Home) - read and write files in avro format
+* [ravro](user>ravro>Home) - read and write files in avro format
 * [plyrmr](user>plyrmr>Home) - higher level plyr-like data processing for structured data, powered by `rmr`
 * [rmr](user>rmr>Home) - functions providing Hadoop MapReduce functionality in R 
 * [rhdfs](user>rhdfs>Home) - functions providing file management of the HDFS from within R 
 * [rhbase](user>rhbase>Home) - functions providing database management for the HBase distributed database from within R
 
+## More Information
 
-# More information about RHadoop
-
-* Problem, suggestions, interesting examples? Post a message on the [RHadoop Google Group](https://groups.google.com/forum/#!forum/rhadoop)
-* [Overview of RHadoop](http://blog.revolutionanalytics.com/2011/09/mapreduce-hadoop-r.html), from the [Revolution Analytics blog](http://blog.revolutionanalytics.com).
+* Problem, suggestion, interesting example? Post on the [RHadoop Forum](https://groups.google.com/forum/#!forum/rhadoop)
+* [Overview of RHadoop](http://blog.revolutionanalytics.com/2011/09/mapreduce-hadoop-r.html) from the Revolution Analytics blog
 * [Slides and Replay](http://www.revolutionanalytics.com/news-events/free-webinars/2011/r-and-hadoop/) of 30-minute presentation about RHadoop, "Leveraging R in Hadoop Environments". 
 * [R in a Nutshell, 2nd edition](http://shop.oreilly.com/product/0636920022008.do) devotes a good part of the last chapter to RHadoop. _"The most mature (and best integrated) project for R and Hadoop is RHadoop."_
 * [For developers](dev>Home)
 
-Questions: Please participate in our [discussion group](https://groups.google.com/forum/?fromgroups#!forum/rhadoop). 
-
-# News
+## News/Notes
 * 02/12/2015 [plyrmr](user>plyrmr>Home) 0.6.0 Spark backend now fully functional, some programming-friendly changes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/plyrmr/releases/).
 * 02/12/2015 [rmr](user>rmr>Home) 3.3.1 Bug fixes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/rmr2/releases/).
 * 12/8/2014 [plyrmr](user>plyrmr>Home) 0.5.0. New function `VAR` helps using plyrmr in programs. More basic data frame functions in their big data version. Transparent caching of intermediate results. Fast aggregation functions for the small groups case. See the [Changelog](user>plyrmr>Changelog).
