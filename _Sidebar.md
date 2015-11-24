@@ -6,4 +6,5 @@
 ##### [rhbase](user>rhbase>Home) 
 ##### [rhdfs](user>rhdfs>Home) 
 ##### [rmr](user>rmr>Home) 
+##### [[FAQ]]
 ##### [Dev info](dev>Home) 
