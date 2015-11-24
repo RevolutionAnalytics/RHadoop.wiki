@@ -1,4 +1,4 @@
-##### [[About RHadoop]] 
+##### [About RHadoop](home) 
 ##### [[Downloads]] 
 ##### [Installation on RHEL](https://github.com/RevolutionAnalytics/RHadoop/wiki/Installing-RHadoop-on-RHEL)
 ##### [ravro](user>ravro>Home)
