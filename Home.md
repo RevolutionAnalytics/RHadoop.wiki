@@ -9,7 +9,7 @@ RHadoop consists of the following packages:
 * [rhdfs](user>rhdfs>Home) - functions providing file management of the HDFS from within R 
 * [rhbase](user>rhbase>Home) - functions providing database management for the HBase distributed database from within R
 
-### More Information
+**More Information**
 
 * Problem, suggestion, interesting example? Post on the [RHadoop Forum](https://groups.google.com/forum/#!forum/rhadoop)
 * [Overview of RHadoop](http://blog.revolutionanalytics.com/2011/09/mapreduce-hadoop-r.html) from the Revolution Analytics blog
@@ -17,7 +17,7 @@ RHadoop consists of the following packages:
 * [R in a Nutshell, 2nd edition](http://shop.oreilly.com/product/0636920022008.do) devotes a good part of the last chapter to RHadoop. _"The most mature (and best integrated) project for R and Hadoop is RHadoop."_
 * [For developers](dev>Home)
 
-### News/Notes
+**News/Notes**
 * 02/12/2015 [plyrmr](user>plyrmr>Home) 0.6.0 Spark backend now fully functional, some programming-friendly changes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/plyrmr/releases/).
 * 02/12/2015 [rmr](user>rmr>Home) 3.3.1 Bug fixes and updated tests. See [Releases](https://github.com/RevolutionAnalytics/rmr2/releases/).
 * 12/8/2014 [plyrmr](user>plyrmr>Home) 0.5.0. New function `VAR` helps using plyrmr in programs. More basic data frame functions in their big data version. Transparent caching of intermediate results. Fast aggregation functions for the small groups case. See the [Changelog](user>plyrmr>Changelog).
